@@ -4,8 +4,8 @@ import {
   HydrationBoundary,
   QueryClient,
 } from "@tanstack/react-query";
-import NoteDetailsClient from "../NoteDetails.client";
-import css from "../NoteDetails.module.css";
+import NoteDetailsClient from "./NoteDetails.client";
+import css from "./NoteDetails.module.css";
 import { fetchNoteById } from "@/lib/api";
 
 export const metadata: Metadata = {
